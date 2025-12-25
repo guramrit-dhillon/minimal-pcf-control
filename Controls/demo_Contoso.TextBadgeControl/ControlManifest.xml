@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<manifest>
+  <control namespace="Contoso" constructor="TextBadgeControl" version="0.0.1" display-name-key="TextBadgeControl" description-key="TextBadgeControl description" control-type="virtual" >
+    <external-service-usage enabled="false">
+    </external-service-usage>
+    <property name="labelValue" display-name-key="Label Value" description-key="Label Value" usage="bound" of-type="SingleLine.Text" required="true" />
+    <resources>
+      <code path="control.js" order="1" />
+      <platform-library name="React" version="16.14.0" />
+    </resources>
+  </control>
+</manifest>
